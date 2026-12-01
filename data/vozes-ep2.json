@@ -1,0 +1,222 @@
+{
+ "jubileu": {
+  "despacho": [
+   "assets/audio/jubileu/fala_052.mp3",
+   "assets/audio/jubileu/fala_081.mp3",
+   "assets/audio/jubileu/fala_252.mp3",
+   "assets/audio/jubileu/fala_305.mp3",
+   "assets/audio/jubileu/fala_311.mp3",
+   "assets/audio/jubileu/fala_350.mp3",
+   "assets/audio/jubileu/fala_371.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/jubileu/fala_069.mp3",
+   "assets/audio/jubileu/fala_126.mp3",
+   "assets/audio/jubileu/fala_194.mp3",
+   "assets/audio/jubileu/fala_266.mp3",
+   "assets/audio/jubileu/fala_289.mp3",
+   "assets/audio/jubileu/fala_341.mp3",
+   "assets/audio/jubileu/fala_438.mp3"
+  ],
+  "falha": [
+   "assets/audio/jubileu/fala_142.mp3",
+   "assets/audio/jubileu/fala_173.mp3",
+   "assets/audio/jubileu/fala_359.mp3",
+   "assets/audio/jubileu/fala_494.mp3"
+  ],
+  "entrada": [],
+  "inicio": [],
+  "geral": []
+ },
+ "noturno": {
+  "despacho": [
+   "assets/audio/noturno/fala_067.mp3",
+   "assets/audio/noturno/fala_302.mp3",
+   "assets/audio/noturno/fala_313.mp3",
+   "assets/audio/noturno/fala_366.mp3",
+   "assets/audio/noturno/fala_460.mp3",
+   "assets/audio/noturno/fala_505.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/noturno/fala_112.mp3",
+   "assets/audio/noturno/fala_288.mp3",
+   "assets/audio/noturno/fala_299.mp3",
+   "assets/audio/noturno/fala_306.mp3",
+   "assets/audio/noturno/fala_316.mp3"
+  ],
+  "falha": [
+   "assets/audio/noturno/fala_019.mp3",
+   "assets/audio/noturno/fala_042.mp3",
+   "assets/audio/noturno/fala_391.mp3",
+   "assets/audio/noturno/fala_478.mp3",
+   "assets/audio/noturno/fala_494.mp3"
+  ],
+  "entrada": [],
+  "inicio": [],
+  "geral": []
+ },
+ "vampira": {
+  "despacho": [
+   "assets/audio/vampira/fala_048.mp3",
+   "assets/audio/vampira/fala_070.mp3",
+   "assets/audio/vampira/fala_133.mp3",
+   "assets/audio/vampira/fala_263.mp3",
+   "assets/audio/vampira/fala_356.mp3",
+   "assets/audio/vampira/fala_433.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/vampira/fala_021.mp3",
+   "assets/audio/vampira/fala_127.mp3",
+   "assets/audio/vampira/fala_237.mp3",
+   "assets/audio/vampira/fala_277.mp3",
+   "assets/audio/vampira/fala_360.mp3",
+   "assets/audio/vampira/fala_374.mp3"
+  ],
+  "falha": [
+   "assets/audio/vampira/fala_057.mp3",
+   "assets/audio/vampira/fala_116.mp3",
+   "assets/audio/vampira/fala_245.mp3",
+   "assets/audio/vampira/fala_337.mp3",
+   "assets/audio/vampira/fala_419.mp3"
+  ],
+  "entrada": [],
+  "inicio": [],
+  "geral": []
+ },
+ "homem-aranha": {
+  "despacho": [
+   "assets/audio/homem-aranha/fala_027.mp3",
+   "assets/audio/homem-aranha/fala_110.mp3",
+   "assets/audio/homem-aranha/fala_138.mp3",
+   "assets/audio/homem-aranha/fala_232.mp3",
+   "assets/audio/homem-aranha/fala_261.mp3",
+   "assets/audio/homem-aranha/fala_346.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/homem-aranha/fala_091.mp3",
+   "assets/audio/homem-aranha/fala_157.mp3",
+   "assets/audio/homem-aranha/fala_206.mp3",
+   "assets/audio/homem-aranha/fala_284.mp3",
+   "assets/audio/homem-aranha/fala_327.mp3"
+  ],
+  "falha": [
+   "assets/audio/homem-aranha/fala_001.mp3",
+   "assets/audio/homem-aranha/fala_052.mp3",
+   "assets/audio/homem-aranha/fala_055.mp3",
+   "assets/audio/homem-aranha/fala_274.mp3",
+   "assets/audio/homem-aranha/fala_301.mp3"
+  ],
+  "entrada": [
+   "assets/audio/homem-aranha/fala_071.mp3"
+  ],
+  "inicio": [],
+  "geral": []
+ },
+ "gambit": {
+  "despacho": [
+   "assets/audio/gambit/fala_097.mp3",
+   "assets/audio/gambit/fala_099.mp3",
+   "assets/audio/gambit/fala_145.mp3",
+   "assets/audio/gambit/fala_162.mp3",
+   "assets/audio/gambit/fala_188.mp3",
+   "assets/audio/gambit/fala_248.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/gambit/fala_026.mp3",
+   "assets/audio/gambit/fala_103.mp3",
+   "assets/audio/gambit/fala_158.mp3",
+   "assets/audio/gambit/fala_202.mp3",
+   "assets/audio/gambit/fala_218.mp3",
+   "assets/audio/gambit/fala_228.mp3"
+  ],
+  "falha": [
+   "assets/audio/gambit/fala_034.mp3",
+   "assets/audio/gambit/fala_116.mp3",
+   "assets/audio/gambit/fala_124.mp3",
+   "assets/audio/gambit/fala_131.mp3",
+   "assets/audio/gambit/fala_314.mp3",
+   "assets/audio/gambit/fala_316.mp3"
+  ],
+  "entrada": [
+   "assets/audio/gambit/fala_003.mp3"
+  ],
+  "inicio": [],
+  "geral": []
+ },
+ "tempestade": {
+  "despacho": [
+   "assets/audio/tempestade/fala_036.mp3",
+   "assets/audio/tempestade/fala_040.mp3",
+   "assets/audio/tempestade/fala_141.mp3",
+   "assets/audio/tempestade/fala_220.mp3",
+   "assets/audio/tempestade/fala_224.mp3",
+   "assets/audio/tempestade/fala_230.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/tempestade/fala_108.mp3",
+   "assets/audio/tempestade/fala_170.mp3",
+   "assets/audio/tempestade/fala_193.mp3",
+   "assets/audio/tempestade/fala_241.mp3",
+   "assets/audio/tempestade/fala_260.mp3"
+  ],
+  "falha": [
+   "assets/audio/tempestade/fala_166.mp3",
+   "assets/audio/tempestade/fala_179.mp3",
+   "assets/audio/tempestade/fala_188.mp3",
+   "assets/audio/tempestade/fala_279.mp3"
+  ],
+  "entrada": [
+   "assets/audio/tempestade/fala_114.mp3"
+  ],
+  "inicio": [],
+  "geral": []
+ },
+ "deadpool": {
+  "despacho": [
+   "assets/audio/deadpool/fala_163.mp3",
+   "assets/audio/deadpool/fala_184.mp3",
+   "assets/audio/deadpool/fala_188.mp3",
+   "assets/audio/deadpool/fala_325.mp3",
+   "assets/audio/deadpool/fala_450.mp3",
+   "assets/audio/deadpool/fala_530.mp3"
+  ],
+  "chegada": [],
+  "sucesso": [
+   "assets/audio/deadpool/fala_179.mp3",
+   "assets/audio/deadpool/fala_250.mp3",
+   "assets/audio/deadpool/fala_350.mp3",
+   "assets/audio/deadpool/fala_376.mp3",
+   "assets/audio/deadpool/fala_457.mp3",
+   "assets/audio/deadpool/fala_524.mp3"
+  ],
+  "falha": [
+   "assets/audio/deadpool/fala_219.mp3",
+   "assets/audio/deadpool/fala_420.mp3",
+   "assets/audio/deadpool/fala_580.mp3",
+   "assets/audio/deadpool/fala_607.mp3"
+  ],
+  "entrada": [
+   "assets/audio/deadpool/fala_315.mp3"
+  ],
+  "inicio": [],
+  "geral": []
+ },
+ "xavier": {
+  "despacho": [],
+  "chegada": [],
+  "sucesso": [],
+  "falha": [],
+  "entrada": [],
+  "inicio": [
+   "assets/audio/xavier/fala_011.mp3",
+   "assets/audio/xavier/fala_045.mp3"
+  ],
+  "geral": []
+ }
+}

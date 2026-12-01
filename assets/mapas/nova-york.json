@@ -1,0 +1,62 @@
+{
+  "largura": 2400,
+  "altura": 1350,
+  "pontos": {
+    "Central Park": [
+      899,
+      534
+    ],
+    "Times Square": [
+      1116,
+      609
+    ],
+    "Midtown": [
+      1298,
+      421
+    ],
+    "Queens": [
+      486,
+      692
+    ],
+    "Ponte do Brooklyn": [
+      1515,
+      1042
+    ],
+    "Harlem": [
+      668,
+      439
+    ],
+    "Chinatown": [
+      1550,
+      866
+    ],
+    "Quinta Avenida": [
+      1102,
+      586
+    ],
+    "Hell's Kitchen": [
+      1228,
+      579
+    ],
+    "Broadway": [
+      1312,
+      789
+    ],
+    "Nova Jersey": [
+      1480,
+      481
+    ],
+    "Brooklyn": [
+      1410,
+      1188
+    ],
+    "Bronx": [
+      486,
+      362
+    ],
+    "Metrô da Times Square": [
+      1092,
+      696
+    ]
+  }
+}

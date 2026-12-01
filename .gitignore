@@ -1,0 +1,16 @@
+# Originais pesados ficam fora do repositório
+assets/**/raw/
+*.zip
+*.mp4
+*.mov
+*.webm
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e dependências
+.vscode/
+.idea/
+node_modules/

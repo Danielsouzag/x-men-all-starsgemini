@@ -1,0 +1,919 @@
+{
+ "episodio": 2,
+ "local": "Nova York",
+ "mapa": "nova-york",
+ "plantao": {
+  "inicio": "18:00",
+  "fim": "02:00",
+  "duracaoSegundos": 600
+ },
+ "equipeInicial": [
+  "jubileu",
+  "noturno",
+  "vampira"
+ ],
+ "base": [
+  1180,
+  640
+ ],
+ "chamados": [
+  {
+   "id": "diabinho-metro",
+   "titulo": "Diabinho no metrô",
+   "tipo": "ameaca",
+   "quem": "Maquinista",
+   "handle": "@LINHAQ",
+   "categoria": "AMEAÇA",
+   "fala": "Tem um bicho pequeno, vermelho e com chifre roendo os cabos da linha Q!",
+   "falaExtra": "O trem parou no túnel e o pessoal está começando a ficar nervoso.",
+   "requisitos": [
+    "<b>Tirar</b> o demônio dos cabos",
+    "<b>Religar</b> a linha sem fritar ninguém"
+   ],
+   "exige": [
+    3,
+    2,
+    2,
+    1,
+    2
+   ],
+   "espacos": 1,
+   "pos": [
+    875,
+    526
+   ],
+   "aparece": 5,
+   "expira": 50,
+   "silhueta": "assets/silhuetas/motorista.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1145.3,
+     652.0
+    ],
+    [
+     884.0,
+     521.3
+    ],
+    [
+     874.7,
+     526.0
+    ],
+    [
+     875,
+     526
+    ]
+   ]
+  },
+  {
+   "id": "assalto-hells-kitchen",
+   "titulo": "Assalto em Hell's Kitchen",
+   "tipo": "crime",
+   "quem": "Policial",
+   "handle": "@NYPD_HK",
+   "categoria": "CRIME",
+   "fala": "Três caras levaram tudo de uma joalheria enquanto todo mundo olhava os bichos com chifre!",
+   "falaExtra": "Foram para o norte num carro preto. A gente não alcança, mandem alguém rápido!",
+   "requisitos": [
+    "<b>Alcançar</b> o carro de fuga",
+    "<b>Recuperar</b> as joias"
+   ],
+   "exige": [
+    3,
+    2,
+    3,
+    2,
+    1
+   ],
+   "espacos": 1,
+   "pos": [
+    819,
+    386
+   ],
+   "aparece": 25,
+   "expira": 50,
+   "silhueta": "assets/silhuetas/policial.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1220.0,
+     614.7
+    ],
+    [
+     828.0,
+     418.7
+    ],
+    [
+     865.3,
+     400.0
+    ],
+    [
+     818.7,
+     376.7
+    ],
+    [
+     819,
+     386
+    ]
+   ]
+  },
+  {
+   "id": "incendio-harlem",
+   "titulo": "Incêndio no Harlem",
+   "tipo": "desastre",
+   "quem": "Bombeiro",
+   "handle": "@FDNY_HARLEM",
+   "categoria": "DESASTRE",
+   "fala": "Uns demônios de fogo entraram num prédio residencial e o terceiro andar já está tomado.",
+   "falaExtra": "A mangueira não alcança tão alto. Só se chovesse em cima desse prédio!",
+   "requisitos": [
+    "<b>Tirar</b> os moradores do prédio",
+    "<b>Conter</b> o fogo antes que se espalhe"
+   ],
+   "exige": [
+    2,
+    4,
+    3,
+    2,
+    1
+   ],
+   "espacos": 2,
+   "pos": [
+    445,
+    293
+   ],
+   "aparece": 50,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/bombeiro.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1108.0,
+     670.7
+    ],
+    [
+     389.3,
+     311.3
+    ],
+    [
+     426.7,
+     292.7
+    ],
+    [
+     445.3,
+     302.0
+    ],
+    [
+     445,
+     293
+    ]
+   ]
+  },
+  {
+   "id": "metro-times-square",
+   "titulo": "Civis presos no metrô",
+   "tipo": "resgate",
+   "quem": "Segurança",
+   "handle": "@METRONY",
+   "categoria": "RESGATE",
+   "fala": "Tem uns bichos com chifre na plataforma e trinta pessoas presas num vagão!",
+   "falaExtra": "Os túneis estão bloqueados dos dois lados, ninguém consegue entrar a pé.",
+   "requisitos": [
+    "<b>Alcançar</b> o vagão preso no meio do túnel",
+    "<b>Acalmar</b> as trinta pessoas em pânico"
+   ],
+   "exige": [
+    1,
+    2,
+    5,
+    3,
+    1
+   ],
+   "espacos": 2,
+   "pos": [
+    728,
+    464
+   ],
+   "aparece": 80,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/seguranca.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1145.3,
+     652.0
+    ],
+    [
+     753.3,
+     456.0
+    ],
+    [
+     725.3,
+     470.0
+    ],
+    [
+     728,
+     464
+    ]
+   ]
+  },
+  {
+   "id": "fotografo",
+   "titulo": "Fotógrafo encurralado",
+   "tipo": "resgate",
+   "quem": "Fotógrafo",
+   "handle": "@CLARIMDIARIO",
+   "categoria": "RESGATE",
+   "fala": "Oi, é... eu fui tirar umas fotos dos demônios e agora estou meio cercado num beco de Midtown.",
+   "falaExtra": "Não é nada demais! Mas se puderem mandar alguém, eu agradeço. E rápido, de preferência.",
+   "requisitos": [
+    "<b>Proteger</b> o fotógrafo",
+    "<b>Espantar</b> os demônios do beco"
+   ],
+   "exige": [
+    3,
+    2,
+    3,
+    2,
+    2
+   ],
+   "espacos": 2,
+   "pos": [
+    905,
+    300
+   ],
+   "aparece": 110,
+   "expira": 50,
+   "recruta": "homem-aranha",
+   "aposMissao": "O fotógrafo agradeceu e sumiu quando a equipe se virou. Segundos depois, alguém de vermelho e azul apareceu balançando entre os prédios.",
+   "silhueta": "assets/silhuetas/fotografo.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1220.0,
+     614.7
+    ],
+    [
+     762.7,
+     386.0
+    ],
+    [
+     893.3,
+     320.7
+    ],
+    [
+     905,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "cassino",
+   "titulo": "Cassino clandestino",
+   "tipo": "social",
+   "quem": "Informante",
+   "handle": "@DESCONHECIDO",
+   "categoria": "SOCIAL",
+   "fala": "Sei de onde vêm os demônios, chérie. Venham até Chinatown e eu conto. Talvez.",
+   "falaExtra": "Tragam alguém que saiba conversar. Ou que saiba perder no pôquer.",
+   "requisitos": [
+    "<b>Convencer</b> o informante a falar",
+    "<b>Descobrir</b> a origem das fendas"
+   ],
+   "exige": [
+    1,
+    1,
+    2,
+    5,
+    4
+   ],
+   "espacos": 1,
+   "pos": [
+    1033,
+    577
+   ],
+   "aparece": 150,
+   "expira": 55,
+   "recruta": "gambit",
+   "aposMissao": "O informante era o Gambit. Ele embaralhou as cartas, sorriu e disse que a equipe precisava de alguém com sorte.",
+   "silhueta": "assets/silhuetas/dono-de-bar.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1182.7,
+     633.3
+    ],
+    [
+     1052.0,
+     568.0
+    ],
+    [
+     1033.3,
+     577.3
+    ],
+    [
+     1033,
+     577
+    ]
+   ]
+  },
+  {
+   "id": "tempestade-eletrica",
+   "titulo": "Tempestade elétrica",
+   "tipo": "desastre",
+   "quem": "Meteorologista",
+   "handle": "@NYWEATHER",
+   "categoria": "DESASTRE",
+   "fala": "Tem uma tempestade elétrica parada só em cima do Central Park. Isso não existe!",
+   "falaExtra": "E tem alguém no meio dela. Voando.",
+   "requisitos": [
+    "<b>Chegar</b> ao centro da tempestade",
+    "<b>Descobrir</b> quem está lá dentro"
+   ],
+   "exige": [
+    1,
+    3,
+    3,
+    1,
+    3
+   ],
+   "espacos": 2,
+   "pos": [
+    599,
+    356
+   ],
+   "aparece": 190,
+   "expira": 55,
+   "recruta": "tempestade",
+   "aposMissao": "Era a Tempestade, segurando sozinha um bando de demônios voadores. Ela desceu das nuvens e voltou com a equipe.",
+   "silhueta": "assets/silhuetas/pedestre.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1220.0,
+     614.7
+    ],
+    [
+     622.7,
+     316.0
+    ],
+    [
+     599,
+     356
+    ]
+   ]
+  },
+  {
+   "id": "chimichangas",
+   "titulo": "Homem de vermelho",
+   "tipo": "ameaca",
+   "quem": "Vendedor de cachorro-quente",
+   "handle": "@HOTDOGDOJOE",
+   "categoria": "AMEAÇA",
+   "fala": "Tem um cara de máscara vermelha brigando com uns bichos com chifre. Ele disse que só para se alguém trouxer chimichangas.",
+   "falaExtra": "Eu não sei se isso é com vocês ou com a polícia.",
+   "requisitos": [
+    "<b>Ajudar</b> o mascarado contra os demônios",
+    "<b>Arrumar</b> umas chimichangas"
+   ],
+   "exige": [
+    4,
+    3,
+    2,
+    1,
+    1
+   ],
+   "espacos": 1,
+   "pos": [
+    324,
+    461
+   ],
+   "aparece": 230,
+   "expira": 50,
+   "recruta": "deadpool",
+   "aposMissao": "O mascarado era o Deadpool. Ele comeu as chimichangas, olhou direto para a tela e disse que agora fazia parte da equipe.",
+   "silhueta": "assets/silhuetas/seguranca.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1108.0,
+     670.7
+    ],
+    [
+     1042.7,
+     638.0
+    ],
+    [
+     1005.3,
+     656.7
+    ],
+    [
+     1052.0,
+     680.0
+    ],
+    [
+     977.3,
+     717.3
+    ],
+    [
+     930.7,
+     694.0
+    ],
+    [
+     893.3,
+     712.7
+    ],
+    [
+     370.7,
+     451.3
+    ],
+    [
+     333.3,
+     470.0
+    ],
+    [
+     324.0,
+     465.3
+    ],
+    [
+     324,
+     461
+    ]
+   ]
+  },
+  {
+   "id": "protesto",
+   "titulo": "Protesto no Central Park",
+   "tipo": "social",
+   "quem": "Manifestante",
+   "handle": "@MUTANTESNY",
+   "categoria": "SOCIAL",
+   "fala": "Um grupo antimutante cercou a gente no Central Park. Estão culpando os mutantes pelos demônios!",
+   "falaExtra": "Se mandarem alguém para brigar, vai piorar. Mandem alguém para conversar.",
+   "requisitos": [
+    "<b>Acalmar</b> a multidão",
+    "<b>Proteger</b> os mutantes que estão no parque"
+   ],
+   "exige": [
+    1,
+    1,
+    1,
+    6,
+    3
+   ],
+   "espacos": 2,
+   "pos": [
+    650,
+    318
+   ],
+   "aparece": 270,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/manifestante.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1220.0,
+     614.7
+    ],
+    [
+     632.0,
+     320.7
+    ],
+    [
+     650.7,
+     311.3
+    ],
+    [
+     650,
+     318
+    ]
+   ]
+  },
+  {
+   "id": "crianca-mutante",
+   "titulo": "Criança mutante",
+   "tipo": "resgate",
+   "quem": "Mãe preocupada",
+   "handle": "@MAEDOLUCAS",
+   "categoria": "RESGATE",
+   "fala": "Meu filho começou a soltar faíscas pelas mãos e não consegue parar!",
+   "falaExtra": "Ele está com medo de machucar alguém. Por favor, venham rápido.",
+   "requisitos": [
+    "<b>Acalmar</b> o menino",
+    "<b>Ensinar</b> ele a controlar o poder"
+   ],
+   "exige": [
+    0,
+    2,
+    2,
+    4,
+    3
+   ],
+   "espacos": 1,
+   "pos": [
+    380,
+    525
+   ],
+   "aparece": 310,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/mae.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1108.0,
+     670.7
+    ],
+    [
+     1042.7,
+     638.0
+    ],
+    [
+     1005.3,
+     656.7
+    ],
+    [
+     1052.0,
+     680.0
+    ],
+    [
+     977.3,
+     717.3
+    ],
+    [
+     930.7,
+     694.0
+    ],
+    [
+     893.3,
+     712.7
+    ],
+    [
+     501.3,
+     516.7
+    ],
+    [
+     426.7,
+     554.0
+    ],
+    [
+     380.0,
+     530.7
+    ],
+    [
+     380,
+     525
+    ]
+   ]
+  },
+  {
+   "id": "onibus",
+   "titulo": "Ônibus sem freio",
+   "tipo": "resgate",
+   "quem": "Motorista",
+   "handle": "@MTA_BUS",
+   "categoria": "RESGATE",
+   "fala": "Estou descendo a Broadway sem freio, com um ônibus cheio de crianças, e tem demônio atrás!",
+   "falaExtra": "Ninguém alcança a gente entre esses prédios. Só se alguém amarrasse o ônibus lá de cima!",
+   "requisitos": [
+    "<b>Parar</b> o ônibus",
+    "<b>Afastar</b> os demônios"
+   ],
+   "exige": [
+    2,
+    5,
+    3,
+    1,
+    1
+   ],
+   "espacos": 2,
+   "pos": [
+    960,
+    470
+   ],
+   "aparece": 350,
+   "expira": 50,
+   "silhueta": "assets/silhuetas/motorista.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1220.0,
+     614.7
+    ],
+    [
+     958.7,
+     484.0
+    ],
+    [
+     968.0,
+     479.3
+    ],
+    [
+     960,
+     470
+    ]
+   ]
+  },
+  {
+   "id": "hospital",
+   "titulo": "Hospital sem energia",
+   "tipo": "resgate",
+   "quem": "Enfermeira",
+   "handle": "@HKGENERAL",
+   "categoria": "RESGATE",
+   "fala": "A energia caiu e tem demônios nos corredores. Os aparelhos da UTI estão na bateria.",
+   "falaExtra": "Precisamos de alguém que saiba religar o gerador. E rápido.",
+   "requisitos": [
+    "<b>Religar</b> o gerador",
+    "<b>Proteger</b> os pacientes"
+   ],
+   "exige": [
+    2,
+    2,
+    2,
+    2,
+    5
+   ],
+   "espacos": 2,
+   "pos": [
+    775,
+    425
+   ],
+   "aparece": 390,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/enfermeira.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1182.7,
+     633.3
+    ],
+    [
+     772.0,
+     428.0
+    ],
+    [
+     775,
+     425
+    ]
+   ]
+  },
+  {
+   "id": "fenda-chinatown",
+   "titulo": "Fenda em Chinatown",
+   "tipo": "ameaca",
+   "quem": "Comerciante",
+   "handle": "@CANALST",
+   "categoria": "AMEAÇA",
+   "fala": "Abriu um buraco brilhante no meio da rua e não para de sair bicho de dentro!",
+   "falaExtra": "Já fechei a loja. A rua inteira está correndo.",
+   "requisitos": [
+    "<b>Conter</b> os demônios na rua",
+    "<b>Isolar</b> a fenda até alguém saber fechá-la"
+   ],
+   "exige": [
+    4,
+    3,
+    2,
+    1,
+    3
+   ],
+   "espacos": 3,
+   "pos": [
+    1000,
+    615
+   ],
+   "aparece": 430,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/pedestre.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1108.0,
+     670.7
+    ],
+    [
+     996.0,
+     614.7
+    ],
+    [
+     1000,
+     615
+    ]
+   ]
+  },
+  {
+   "id": "demonio-gigante",
+   "titulo": "Demônio gigante",
+   "tipo": "ameaca",
+   "quem": "Turista",
+   "handle": "@IHEARTNY",
+   "categoria": "AMEAÇA",
+   "fala": "Tem um demônio do tamanho de um prédio na Times Square! Eu estou filmando tudo!",
+   "falaExtra": "Ele acabou de comer um outdoor.",
+   "requisitos": [
+    "<b>Derrubar</b> o demônio",
+    "<b>Tirar</b> os curiosos da praça"
+   ],
+   "exige": [
+    6,
+    5,
+    2,
+    1,
+    2
+   ],
+   "espacos": 3,
+   "pos": [
+    760,
+    395
+   ],
+   "aparece": 470,
+   "expira": 55,
+   "silhueta": "assets/silhuetas/pedestre.png",
+   "voz": "f",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1182.7,
+     633.3
+    ],
+    [
+     725.3,
+     404.7
+    ],
+    [
+     753.3,
+     390.7
+    ],
+    [
+     760,
+     395
+    ]
+   ]
+  },
+  {
+   "id": "demonio-alfa",
+   "titulo": "Demônio-alfa",
+   "tipo": "chefe",
+   "quem": "Professor Xavier",
+   "handle": "@CEREBRO",
+   "categoria": "CHEFE",
+   "fala": "O Cérebro detectou uma assinatura enorme no Central Park. É o que está puxando os outros.",
+   "falaExtra": "Mandem os melhores. Todos os que puderem.",
+   "requisitos": [
+    "<b>Enfrentar</b> o demônio-alfa",
+    "<b>Impedir</b> que a fenda cresça"
+   ],
+   "exige": [
+    6,
+    6,
+    4,
+    2,
+    4
+   ],
+   "espacos": 4,
+   "pos": [
+    575,
+    370
+   ],
+   "aparece": 520,
+   "expira": 70,
+   "retrato": "assets/icons/img_icon_xavier.png",
+   "voz": "m",
+   "rota": [
+    [
+     1180,
+     640
+    ],
+    [
+     1173.3,
+     638.0
+    ],
+    [
+     1108.0,
+     670.7
+    ],
+    [
+     557.3,
+     395.3
+    ],
+    [
+     575,
+     370
+    ]
+   ]
+  }
+ ],
+ "baseNome": "Estação City Hall",
+ "baseTexto": "A estação de metrô City Hall está fechada desde 1945, mas os túneis dela ainda se ligam aos túneis dos Morlocks. Callisto deixou o Professor montar ali uma base em troca de uma coisa: os demônios estão subindo pelo metrô, e quem mora lá embaixo é o primeiro a sofrer. Os heróis saem da estação para cada chamado e voltam para ela para descansar."
+}

@@ -1,0 +1,575 @@
+{
+  "versao": 1,
+  "escalaAtributos": [
+    1,
+    10
+  ],
+  "herois": [
+    {
+      "id": "emma",
+      "nome": "Emma Frost",
+      "funcaoRivals": "Vanguarda",
+      "atributos": {
+        "combate": 3,
+        "vigor": 4,
+        "mobilidade": 1,
+        "carisma": 4,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Diamante ou mente",
+        "tipo": "parceria",
+        "efeito": "Ao escalar, escolhe: diamante (+2 Vigor, não se fere) ou telepata (+2 Intelecto e Carisma)",
+        "custo": "A outra forma perde 2 nos mesmos atributos; desconfiança da equipe no começo"
+      },
+      "poderMaximo": {
+        "nome": "Domínio mental",
+        "efeito": "Sucesso garantido contra inimigos humanos; na forma de diamante, ninguém da equipe se fere"
+      },
+      "episodioEntrada": 5,
+      "icone": "img_icon_emma-frost.png"
+    },
+    {
+      "id": "magneto",
+      "nome": "Magneto",
+      "funcaoRivals": "Vanguarda",
+      "atributos": {
+        "combate": 5,
+        "vigor": 3,
+        "mobilidade": 3,
+        "carisma": 1,
+        "intelecto": 4
+      },
+      "poder": {
+        "nome": "Mestre do magnetismo",
+        "tipo": "situacional",
+        "efeito": "+3 contra Sentinelas e máquinas",
+        "custo": "Pode recusar ordens do Xavier (mais provável com afinidade baixa); -1 Carisma com civis"
+      },
+      "poderMaximo": {
+        "nome": "Campo magnético",
+        "efeito": "Congela os timers de todos os chamados do mapa por 30 segundos"
+      },
+      "episodioEntrada": 6,
+      "icone": "img_icon_magneto.png"
+    },
+    {
+      "id": "vampira",
+      "nome": "Vampira",
+      "funcaoRivals": "Vanguarda",
+      "atributos": {
+        "combate": 4,
+        "vigor": 5,
+        "mobilidade": 3,
+        "carisma": 2,
+        "intelecto": 1
+      },
+      "poder": {
+        "nome": "Absorção",
+        "tipo": "parceria",
+        "efeito": "Copia o maior atributo do parceiro de missão",
+        "custo": "Sozinha, -1 em tudo; o parceiro perde 1 no atributo copiado"
+      },
+      "poderMaximo": {
+        "nome": "Absorção total",
+        "efeito": "Copia todos os atributos do herói mais forte em campo"
+      },
+      "episodioEntrada": 1,
+      "icone": "img_icon_rogue.png"
+    },
+    {
+      "id": "ciclope",
+      "nome": "Ciclope",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 4,
+        "vigor": 3,
+        "mobilidade": 1,
+        "carisma": 3,
+        "intelecto": 4
+      },
+      "poder": {
+        "nome": "Líder de campo",
+        "tipo": "parceria",
+        "efeito": "+1 em todos os atributos da equipe",
+        "custo": "Some se o Wolverine estiver junto; sozinho é mediano"
+      },
+      "poderMaximo": {
+        "nome": "Comando tático",
+        "efeito": "+1 em todos os atributos de todas as equipes em campo até terminarem as missões atuais"
+      },
+      "episodioEntrada": 4,
+      "icone": "img_icon_cyclops.png",
+      "rota": "jean-ou-ciclope"
+    },
+    {
+      "id": "jean",
+      "nome": "Jean Grey",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 2,
+        "vigor": 2,
+        "mobilidade": 3,
+        "carisma": 3,
+        "intelecto": 5
+      },
+      "poder": {
+        "nome": "Jean ou Fênix",
+        "tipo": "alternancia",
+        "efeito": "Troca de forma a cada missão. Fênix: sucesso dá +10% na próxima missão e cura os feridos da base",
+        "custo": "Fênix: falha tem 1 chance em 3 de descontrole, senão volta ferida com -2 em tudo (Ciclope junto reduz o risco)"
+      },
+      "poderMaximo": {
+        "nome": "Elo telepático",
+        "efeito": "Neste turno, todas as afinidades contam em dobro"
+      },
+      "episodioEntrada": 4,
+      "icone": "img_icon_the-return-of-jean-grey.png",
+      "rota": "jean-ou-ciclope",
+      "formas": {
+        "jean": {
+          "atributos": {
+            "combate": 2,
+            "vigor": 2,
+            "mobilidade": 3,
+            "carisma": 3,
+            "intelecto": 5
+          },
+          "icone": "img_icon_the-return-of-jean-grey.png",
+          "poderMaximo": {
+            "nome": "Elo telepático",
+            "efeito": "Neste turno, todas as afinidades contam em dobro"
+          }
+        },
+        "fenix": {
+          "atributos": {
+            "combate": 5,
+            "vigor": 4,
+            "mobilidade": 3,
+            "carisma": 1,
+            "intelecto": 2
+          },
+          "icone": "img_icon_phoenix.png",
+          "poderMaximo": {
+            "nome": "Ascensão da Fênix",
+            "efeito": "Sucesso garantido, e o descontrole fica impossível até o fim do turno"
+          }
+        },
+        "descontrole": {
+          "icone": "img_icon_dark-phoenix.png",
+          "cena": "fenix-negra-asas"
+        }
+      }
+    },
+    {
+      "id": "magia",
+      "nome": "Magia",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 4,
+        "vigor": 2,
+        "mobilidade": 5,
+        "carisma": 1,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Discos do Limbo",
+        "tipo": "utilidade",
+        "efeito": "Viagem instantânea de ida e volta para a equipe inteira",
+        "custo": "Cada uso enche a corrupção do Limbo; no 3º, ela descansa um turno"
+      },
+      "poderMaximo": {
+        "nome": "Portal do Limbo",
+        "efeito": "Fecha uma fenda na hora e traz de volta para a base todos os heróis em trânsito"
+      },
+      "episodioEntrada": 3,
+      "icone": "img_icon_magik.png"
+    },
+    {
+      "id": "psylocke",
+      "nome": "Psylocke",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 4,
+        "vigor": 2,
+        "mobilidade": 4,
+        "carisma": 2,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Ninja psíquica",
+        "tipo": "utilidade",
+        "efeito": "Ninguém da equipe dela sai ferido de uma missão",
+        "custo": "Precisa de descanso extra depois de proteger alguém"
+      },
+      "poderMaximo": {
+        "nome": "Dança das lâminas",
+        "efeito": "Acerta automaticamente todos os eventos de escolha das missões em andamento"
+      },
+      "episodioEntrada": 4,
+      "icone": "img_icon_retro-x-uniform.png"
+    },
+    {
+      "id": "tempestade",
+      "nome": "Tempestade",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 3,
+        "vigor": 3,
+        "mobilidade": 4,
+        "carisma": 3,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Senhora do clima",
+        "tipo": "situacional",
+        "efeito": "+2 em incêndios, enchentes e desastres; ignora penalidades de clima",
+        "custo": "-1 em Combate em lugares fechados (claustrofobia)"
+      },
+      "poderMaximo": {
+        "nome": "Fúria da natureza",
+        "efeito": "+20% em todas as missões em andamento no mapa"
+      },
+      "episodioEntrada": 2,
+      "icone": "img_icon_storm.png"
+    },
+    {
+      "id": "wolverine",
+      "nome": "Wolverine",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 5,
+        "vigor": 5,
+        "mobilidade": 2,
+        "carisma": 1,
+        "intelecto": 2
+      },
+      "poder": {
+        "nome": "Fúria berserker",
+        "tipo": "crescimento",
+        "efeito": "Cada falha dá +1 em Combate até o fim do episódio; descansa na metade do tempo",
+        "custo": "Às vezes ignora a ordem e vai para o chamado que ele quer"
+      },
+      "poderMaximo": {
+        "nome": "Berserker total",
+        "efeito": "Combate 10 e não se fere nessa missão; depois, descanso longo"
+      },
+      "episodioEntrada": 4,
+      "icone": "img_icon_wolverine.png"
+    },
+    {
+      "id": "namor",
+      "nome": "Namor",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 5,
+        "vigor": 4,
+        "mobilidade": 2,
+        "carisma": 2,
+        "intelecto": 2
+      },
+      "poder": {
+        "nome": "Rei dos mares",
+        "tipo": "situacional",
+        "efeito": "+2 em todos os atributos perto da água",
+        "custo": "Em terra, -1 em tudo e pode recusar a missão"
+      },
+      "poderMaximo": {
+        "nome": "Imperius Rex",
+        "efeito": "Perto da água, sucesso garantido; em terra, Combate 10 nessa missão"
+      },
+      "episodioEntrada": 3,
+      "icone": "img_icon_namor.png"
+    },
+    {
+      "id": "feiticeira",
+      "nome": "Feiticeira Escarlate",
+      "funcaoRivals": "Duelista",
+      "atributos": {
+        "combate": 4,
+        "vigor": 1,
+        "mobilidade": 2,
+        "carisma": 3,
+        "intelecto": 5
+      },
+      "poder": {
+        "nome": "Magia do caos",
+        "tipo": "risco",
+        "efeito": "Uma vez por turno, transforma uma falha em sucesso",
+        "custo": "Sorteia um efeito colateral: alguém se fere, civis em pânico ou um chamado novo surge"
+      },
+      "poderMaximo": {
+        "nome": "Realidade alterada",
+        "efeito": "Apaga um chamado como se nunca tivesse existido, mas depois surge outro, mais difícil"
+      },
+      "episodioEntrada": 6,
+      "icone": "img_icon_scarlet-witch.png"
+    },
+    {
+      "id": "deadpool",
+      "nome": "Deadpool",
+      "funcaoRivals": "Várias",
+      "atributos": {
+        "combate": 4,
+        "vigor": 5,
+        "mobilidade": 3,
+        "carisma": 2,
+        "intelecto": 1
+      },
+      "poder": {
+        "nome": "Quarta parede",
+        "tipo": "risco",
+        "efeito": "Uma vez por turno, refaz um evento de escolha; nunca se fere",
+        "custo": "1 vez em 4, ele foge do roteiro e escolhe sozinho"
+      },
+      "poderMaximo": {
+        "nome": "Pega a câmera",
+        "efeito": "Refaz do zero uma missão que falhou neste turno"
+      },
+      "episodioEntrada": 2,
+      "icone": "img_icon_deadpool.png"
+    },
+    {
+      "id": "gambit",
+      "nome": "Gambit",
+      "funcaoRivals": "Estrategista",
+      "atributos": {
+        "combate": 3,
+        "vigor": 2,
+        "mobilidade": 3,
+        "carisma": 4,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Tudo ou nada",
+        "tipo": "risco",
+        "efeito": "Ativado, a chance de sucesso vira 50%, sejam quais forem os atributos",
+        "custo": "Ótimo em missões impossíveis, péssimo em missões fáceis"
+      },
+      "poderMaximo": {
+        "nome": "Royal flush",
+        "efeito": "A missão vira sucesso garantido; depois ele descansa o dobro do tempo"
+      },
+      "episodioEntrada": 2,
+      "icone": "img_icon_gambit.png"
+    },
+    {
+      "id": "jubileu",
+      "nome": "Jubileu",
+      "funcaoRivals": "Estrategista",
+      "atributos": {
+        "combate": 2,
+        "vigor": 2,
+        "mobilidade": 3,
+        "carisma": 5,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Aprendiz rápida",
+        "tipo": "crescimento",
+        "efeito": "+1 num atributo a cada missão bem-sucedida",
+        "custo": "Começa fraca e falha muito no início"
+      },
+      "poderMaximo": {
+        "nome": "Show de fogos",
+        "efeito": "Todos os heróis da missão ganham +2 em Carisma e Mobilidade"
+      },
+      "episodioEntrada": 1,
+      "icone": "img_icon_jubilee.png"
+    },
+    {
+      "id": "noturno",
+      "nome": "Noturno",
+      "funcaoRivals": "Estrategista",
+      "atributos": {
+        "combate": 2,
+        "vigor": 2,
+        "mobilidade": 5,
+        "carisma": 3,
+        "intelecto": 3
+      },
+      "poder": {
+        "nome": "Bamf",
+        "tipo": "utilidade",
+        "efeito": "Pode sair de uma missão no meio e chegar instantâneo em outra",
+        "custo": "A missão que ele deixou perde os atributos dele"
+      },
+      "poderMaximo": {
+        "nome": "Bamf de resgate",
+        "efeito": "Chega instantâneo a um chamado prestes a expirar e congela o timer dele"
+      },
+      "episodioEntrada": 1,
+      "icone": "img_icon_nightcrawler.png"
+    }
+  ],
+  "convidados": [
+    {
+      "id": "homem-aranha",
+      "nome": "Homem-Aranha",
+      "atributos": {
+        "combate": 3,
+        "vigor": 3,
+        "mobilidade": 4,
+        "carisma": 3,
+        "intelecto": 4
+      },
+      "poderMaximo": {
+        "nome": "Sentido aranha",
+        "efeito": "Mostra os próximos 3 chamados antes de eles aparecerem"
+      },
+      "episodios": [
+        2,
+        8
+      ],
+      "icone": "img_icon_spider-man-brand-new-day.png",
+      "iconeCivil": "img_icon_peter-parker-the-photographer.png",
+      "barraCheiaAoEntrar": true,
+      "ganhaXP": false
+    },
+    {
+      "id": "tocha-humana",
+      "nome": "Tocha Humana",
+      "atributos": {
+        "combate": 4,
+        "vigor": 3,
+        "mobilidade": 5,
+        "carisma": 3,
+        "intelecto": 2
+      },
+      "poderMaximo": {
+        "nome": "Supernova",
+        "efeito": "Sucesso garantido numa missão, mas ele gasta todo o fogo e vai embora logo depois"
+      },
+      "episodios": [
+        3,
+        8
+      ],
+      "icone": "img_icon_sunny-sizzler.png",
+      "barraCheiaAoEntrar": true,
+      "ganhaXP": false
+    }
+  ],
+  "afinidades": {
+    "escala": [
+      -3,
+      3
+    ],
+    "porNivel": 0.05,
+    "pares": [
+      {
+        "a": "ciclope",
+        "b": "jean",
+        "inicio": 2
+      },
+      {
+        "a": "gambit",
+        "b": "vampira",
+        "inicio": 2
+      },
+      {
+        "a": "noturno",
+        "b": "vampira",
+        "inicio": 2
+      },
+      {
+        "a": "wolverine",
+        "b": "noturno",
+        "inicio": 2
+      },
+      {
+        "a": "namor",
+        "b": "emma",
+        "inicio": 2
+      },
+      {
+        "a": "wolverine",
+        "b": "jubileu",
+        "inicio": 1
+      },
+      {
+        "a": "tempestade",
+        "b": "gambit",
+        "inicio": 1
+      },
+      {
+        "a": "vampira",
+        "b": "magneto",
+        "inicio": 1
+      },
+      {
+        "a": "feiticeira",
+        "b": "magneto",
+        "inicio": 1
+      },
+      {
+        "a": "namor",
+        "b": "ciclope",
+        "inicio": 1
+      },
+      {
+        "a": "jean",
+        "b": "wolverine",
+        "inicio": 1
+      },
+      {
+        "a": "jean",
+        "b": "vampira",
+        "inicio": -1
+      },
+      {
+        "a": "deadpool",
+        "b": "wolverine",
+        "inicio": -1
+      },
+      {
+        "a": "ciclope",
+        "b": "wolverine",
+        "inicio": -2
+      },
+      {
+        "a": "jean",
+        "b": "emma",
+        "inicio": -2
+      },
+      {
+        "a": "homem-aranha",
+        "b": "wolverine",
+        "inicio": 2
+      },
+      {
+        "a": "homem-aranha",
+        "b": "deadpool",
+        "inicio": 1
+      },
+      {
+        "a": "homem-aranha",
+        "b": "noturno",
+        "inicio": 1
+      },
+      {
+        "a": "homem-aranha",
+        "b": "tocha-humana",
+        "inicio": 2
+      },
+      {
+        "a": "tocha-humana",
+        "b": "jubileu",
+        "inicio": 1
+      },
+      {
+        "a": "tocha-humana",
+        "b": "tempestade",
+        "inicio": -1
+      },
+      {
+        "a": "tocha-humana",
+        "b": "namor",
+        "inicio": -1
+      }
+    ],
+    "regrasEspeciais": [
+      "Emma Frost começa com -1 com qualquer X-Man ao entrar",
+      "Jean + Wolverine perdem o bônus se o Ciclope estiver na mesma missão"
+    ]
+  }
+}

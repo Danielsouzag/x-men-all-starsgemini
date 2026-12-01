@@ -1,0 +1,7 @@
+# Texto com fim de linha consistente
+* text=auto
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp3 binary
+*.m4a binary

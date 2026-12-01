@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X-Men All Stars — Cérebro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="palco">
+  <img id="mapa" alt="Mapa de Nova York">
+  <div class="vinheta"></div>
+  <div class="moldura"></div>
+  <header id="topo">
+    <div class="grupo">
+      <svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="none" stroke="#9B7BFF" stroke-width="2"/><path d="M9 9 L25 25 M25 9 L9 25" stroke="#7FD4FF" stroke-width="3" stroke-linecap="round"/></svg>
+      <strong style="font-size:19px;letter-spacing:2px">CÉREBRO</strong>
+      <span class="mono rotulo">EP. 2 — NOVA YORK</span>
+    </div>
+    <div class="grupo">
+      <span id="relogio" class="mono">18:00</span>
+      <div class="barra"><div id="progresso" style="width:0%"></div></div>
+      <span class="mono rotulo">ATÉ 02:00</span>
+      <div class="vel">
+        <button data-vel="0" aria-label="Pausar">❚❚</button>
+        <button data-vel="1" class="on" aria-label="Velocidade normal">▶</button>
+        <button data-vel="2" aria-label="Velocidade dupla">▶▶</button>
+      </div>
+    </div>
+    <div class="grupo">
+      <div class="sons">
+        <button data-som="musica" aria-label="Ligar ou desligar a música" title="Música"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg></button>
+        <button data-som="efeitos" aria-label="Ligar ou desligar os efeitos" title="Efeitos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button data-som="vozes" aria-label="Ligar ou desligar as vozes" title="Vozes"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+      <span class="mono rotulo">REPUTAÇÃO</span>
+      <div id="reputacao"></div>
+    </div>
+  </header>
+  <svg id="rotas" width="1600" height="900" viewBox="0 0 1600 900" aria-hidden="true"></svg>
+  <div id="marcadores"></div>
+  <div id="fichas"></div>
+  <div id="cartas"></div>
+  <div id="camada"></div>
+  <div id="avisos"></div>
+</div>
+<script>window.BASE = window.BASE || '../';</script>
+<script src="dados.js"></script>
+<script src="som.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
